@@ -1,0 +1,14 @@
+[
+  {
+    "id": "user-123",
+    "name": "Danial Asyraff",
+    "tokenBalance": 0,
+    "unlockedFeatures": []
+  },
+  {
+    "id": "user-456",
+    "name": "Jane Doe",
+    "tokenBalance": 100,
+    "unlockedFeatures": []
+  }
+]

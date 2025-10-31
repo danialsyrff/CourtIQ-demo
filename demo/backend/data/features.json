@@ -1,0 +1,8 @@
+[
+  { "id": "vid-001-basic", "name": "Basic Analysis: Team A vs B", "tokenCost": 5 },
+  { "id": "vid-001-deep", "name": "Deep Analysis: Team A vs B", "tokenCost": 15 },
+  { "id": "vid-002-basic", "name": "Basic Analysis: Top 5 Goals", "tokenCost": 3 },
+  { "id": "vid-002-deep", "name": "Deep Analysis: Top 5 Goals", "tokenCost": 10 },
+  { "id": "vid-003-basic", "name": "Basic Analysis: Training Drills", "tokenCost": 2 },
+  { "id": "vid-003-deep", "name": "Deep Analysis: Training Drills", "tokenCost": 8 }
+]

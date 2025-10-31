@@ -1,0 +1,53 @@
+:root {
+  --primary-blue: #007aff; --primary-blue-dark: #0056b3; --secondary-gray: #6c757d;
+  --light-gray: #f8f9fa; --border-gray: #e9ecef; --success-green: #28a745;
+  --success-bg: #e2f5e6; --error-red: #dc3545; --error-bg: #fbebee;
+  --text-dark: #212529; --text-light: #495057; --white: #ffffff;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--light-gray); color: var(--text-dark); margin: 0;
+  padding: 2rem; display: grid; place-items: center; min-height: 100vh;
+}
+.app-container {
+  background: var(--white); border-radius: 12px; box-shadow: var(--shadow);
+  padding: 2.5rem; width: 100%; max-width: 600px; border: 1px solid var(--border-gray);
+}
+.header {
+  border-bottom: 1px solid var(--border-gray); padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+}
+.header h2 { margin-bottom: 0.5rem; }
+.balance { font-size: 1.75rem; font-weight: 600; }
+.balance span { color: var(--primary-blue); font-weight: 700; }
+button {
+  border: none; border-radius: 8px; padding: 0.85rem 1.25rem; font-size: 1rem;
+  font-weight: 600; cursor: pointer; transition: all 0.2s ease-in-out;
+}
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.actions button { background-color: var(--primary-blue); color: var(--white); }
+.actions button:not(:disabled):hover {
+  background-color: var(--primary-blue-dark); transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0, 122, 255, 0.3);
+}
+.feature-item button {
+  background-color: var(--white); color: var(--secondary-gray);
+  border: 1px solid var(--border-gray); font-weight: 500;
+}
+.feature-item button:not(:disabled):hover {
+  background-color: var(--light-gray); border-color: #ced4da; color: var(--text-dark);
+}
+.actions, .features { margin-top: 2rem; }
+.features h3 { margin-bottom: 1rem; }
+.feature-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem; border-radius: 8px; border: 1px solid var(--border-gray);
+  margin-bottom: 0.75rem;
+}
+.feature-item p { margin: 0; color: var(--text-dark); }
+.message {
+  margin-top: 1.5rem; padding: 1rem; border-radius: 8px;
+  font-weight: 500; border: 1px solid transparent;
+}
+.message.success { background-color: var(--success-bg); color: var(--success-green); border-color: var(--success-green); }
+.message.error { background-color: var(--error-bg); color: var(--error-red); border-color: var(--error-red); }

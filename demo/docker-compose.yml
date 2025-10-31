@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  # This is Node.js backend service
+  backend:
+    build: ./backend
+    ports:
+      - "5001:5001" # Map host port 5001 to container port 5001
+    volumes:
+      - ./backend:/app # Syncs local backend folder with the container
+      - /app/node_modules # Tells Docker to use the container's node_modules
+
+  # This is React frontend service
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173" # Map host port 5173 to container port 5173
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend # Tells Docker to start the backend first
