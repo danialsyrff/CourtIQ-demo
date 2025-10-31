@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "27467713-58f1-45fd-af6d-4f719ecb726f",
+    "userId": "user-123",
+    "type": "buy",
+    "amount": 50,
+    "feature": "Token Purchase",
+    "timestamp": "2025-10-31T22:17:10.043Z"
+  },
+  {
+    "id": "abf53de5-80a3-4fa2-a2f5-4225b8986c0f",
+    "userId": "user-123",
+    "type": "spend",
+    "amount": 5,
+    "feature": "Basic Analysis: Team A vs B",
+    "timestamp": "2025-10-31T22:17:13.976Z"
+  },
+  {
+    "id": "a78d9856-3cfd-4ba3-8183-8ca963ff9550",
+    "userId": "user-123",
+    "type": "spend",
+    "amount": 15,
+    "feature": "Deep Analysis: Team A vs B",
+    "timestamp": "2025-10-31T22:17:15.438Z"
+  }
+]

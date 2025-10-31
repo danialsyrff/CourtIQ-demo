@@ -1,6 +1,22 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'http://localhost:5001/api' });
+const getBaseURL = () => {
+  const hostname = window.location.hostname;
+
+  // 1. Check if we are in a GitHub Codespace
+  if (hostname.endsWith('.app.github.dev')) {
+    const backendHostname = hostname.replace('5173', '5001');
+    return `https://${backendHostname}/api`;
+  }
+  
+  // 2. Default to local development
+  return 'http://localhost:5001/api';
+};
+
+const API = axios.create({
+  baseURL: getBaseURL()
+});
+
 const USER_ID = 'user-123';
 
 // 1. getProfile

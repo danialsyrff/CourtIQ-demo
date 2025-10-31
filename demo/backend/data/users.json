@@ -2,8 +2,11 @@
   {
     "id": "user-123",
     "name": "Danial Asyraff",
-    "tokenBalance": 0,
-    "unlockedFeatures": []
+    "tokenBalance": 30,
+    "unlockedFeatures": [
+      "vid-001-basic",
+      "vid-001-deep"
+    ]
   },
   {
     "id": "user-456",
